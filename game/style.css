@@ -1,0 +1,40 @@
+/* Sunnybrook Garden — page chrome around the canvas. The game itself is
+   drawn on the canvas; this only centres it and sets the page colours. */
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #e9dcbb;
+  color: #3a2c18;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+main {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 12px 12px 20px;
+  text-align: center;
+}
+
+canvas {
+  display: block;
+  width: min(1280px, 100%);
+  height: auto;
+  margin: 0 auto;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(58, 44, 24, 0.35);
+  background: #f3ead3;
+}
+
+.help {
+  margin: 12px 0 4px;
+  font-size: 14px;
+}
+
+.credit {
+  margin: 0;
+  font-size: 12px;
+  color: #7a6a4d;
+}
